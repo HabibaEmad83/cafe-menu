@@ -438,6 +438,10 @@ html.reduce .nav{position:relative;color:var(--red);background:var(--cream)}
   var RED = '#A53827', CREAM = '#F7F2C4';
 
   var video = document.querySelector('.film video');
+  if (video && window.matchMedia('(min-aspect-ratio: 3/2)').matches) {
+    video.setAttribute('src', 'wide.mp4');
+    try { video.load(); } catch (e) {}
+  }
   var fillEl = document.querySelector('.film .fill');
   var blendEl = document.querySelector('.film .blend');
   var beats = Array.prototype.slice.call(document.querySelectorAll('.beat'));
