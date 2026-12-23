@@ -140,7 +140,7 @@ body{overflow-x:clip;background:var(--butter)}
 .nav__links{color:inherit}.nav.lite{color:var(--brick)}.nav.solid{background:var(--butter);color:var(--brick)}
 .track{position:relative}
 .track canvas{position:sticky;top:0;width:100%;height:100vh;height:100svh;display:block}
-.beats{position:absolute;inset:0;display:grid;grid-template-rows:repeat(3,1fr)}
+.beats{position:absolute;inset:0;display:grid;grid-template-rows:repeat(2,1fr)}
 .beat{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 7vw;color:var(--butter);min-height:0}
 .beat:nth-child(2){color:var(--brick)}
 .beat h1,.beat h2{font-size:min(10vw,19vh);line-height:1.12;font-weight:800;margin:0}
@@ -185,11 +185,11 @@ body{overflow-x:clip;background:var(--butter)}
 
 }
 
-.track{height:300vh;height:300svh}.track .beat:nth-child(1){background:var(--brick)}.track .beat:nth-child(2){background:var(--butter)}.track .beat:nth-child(3){background:var(--brick)}.track .beat>.film__v{position:absolute;bottom:0;left:0;z-index:0;display:block;pointer-events:none;object-fit:cover}.track .beat>:not(.film__v){position:relative;z-index:2}
+.track{height:200vh;height:200svh}.track .beat:nth-child(1){background:var(--brick)}.track .beat:nth-child(2){background:var(--brick)}.track .beat:nth-child(3){background:var(--brick)}.track .beat>.film__v{position:absolute;bottom:0;left:0;z-index:0;display:block;pointer-events:none;object-fit:cover}.track .beat>:not(.film__v){position:relative;z-index:2}
 @media(max-aspect-ratio:1/1){.track .beat>.film__v.wide{width:100vw!important;height:auto!important;left:0!important;right:0;bottom:0;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%)}}
 @media(min-aspect-ratio:1/1){.track .beat>.film__v.wide{left:0!important;top:0!important;bottom:0!important;width:100%!important;height:100%!important;object-fit:cover;object-position:center center;-webkit-mask-image:none;mask-image:none;filter:none;border-radius:0;box-shadow:none}}
 .track .beat{background:none;gap:0;justify-content:center;align-items:flex-start;padding:0 7vw;color:var(--butter)}
-.track .beat:nth-child(2){color:var(--brick)}
+.track .beat:nth-child(2){color:var(--butter)}
 .track h1,.track h2{font-size:min(9vw,18vh);letter-spacing:0}
 @media(max-aspect-ratio:1/1){.track .beat{justify-content:flex-start;padding:calc(var(--nav-h) + 14px) 7vw 0 14vw}
 .track h1,.track h2{font-size:min(13.5vw,8svh)}.track .beat p{font-size:14px;margin:6px 0 12px}.track .btn{padding:10px 20px}}
@@ -202,7 +202,7 @@ body{overflow-x:clip;background:var(--butter)}
 </nav>
 
 <main>
-  <section class="track" id="film"><div class="beats"><div class="beat"><video class="film__v" autoplay muted loop playsinline preload="auto" poster="poster-cezve.jpg" aria-label="قهوة بتتصب من الكنكة"><source src="cezve (6).mp4" type="video/mp4"></video><h1>قهوة<br>الدار.</h1><p>بن محمّص طازة كل أسبوع، وحلويات بتتعمل في المطبخ، وفطار خفيف من الصبح.</p><a class="btn" href="#menu">المنيو كله</a></div><div class="beat"><video class="film__v wide" autoplay muted loop playsinline preload="auto" poster="poster-spice4.jpg" aria-label="بن وحبهان وقرفة على سطح كريمي"><source src="spice-wide2.mp4" type="video/mp4"></video><h2>بنحمّص<br>بإيدينا.</h2><p>تحميصة أسبوعية لكل نوع بن، عشان كل كوب يطلع بنفس الطعم.</p></div><div class="beat"><video class="film__v" autoplay muted loop playsinline preload="auto" poster="poster-cup.jpg" aria-label="الصبة بتنزل في الفنجان"><source src="cup (6).mp4" type="video/mp4"></video><h2>وتنزل<br>في فنجانك.</h2><p>كل أوردر بيتحضّر في أقل من عشر دقايق.</p><a class="btn" href="#picks">شوف الأكثر طلبًا</a></div></div></section>
+  <section class="track" id="film"><div class="beats"><div class="beat"><video class="film__v" autoplay muted loop playsinline preload="auto" poster="poster-cezve.jpg" aria-label="قهوة بتتصب من الكنكة"><source src="cezve (6).mp4" type="video/mp4"></video><h1>قهوة<br>الدار.</h1><p>بن محمّص طازة كل أسبوع، وحلويات بتتعمل في المطبخ، وفطار خفيف من الصبح.</p><a class="btn" href="#menu">المنيو كله</a></div><div class="beat"><video class="film__v" autoplay muted loop playsinline preload="auto" poster="poster-cup.jpg" aria-label="الصبة بتنزل في الفنجان"><source src="cup (6).mp4" type="video/mp4"></video><h2>وتنزل<br>في فنجانك.</h2><p>كل أوردر بيتحضّر في أقل من عشر دقايق.</p><a class="btn" href="#picks">شوف الأكثر طلبًا</a></div></div></section>
 <section class="band band--cream" id="picks">
     <div class="wrap">
       <div class="band__head">
@@ -489,7 +489,7 @@ body{overflow-x:clip;background:var(--butter)}
 <script>(function(){
 var t=document.querySelector('.track'),nav=document.querySelector('.nav');
 var vs=[].slice.call(t.querySelectorAll('.film__v'));
-var MX=[0.3865,0.4154,0.4577];
+var MX=[0.3865,0.4577];
 function size(){
   var W=t.clientWidth,H=window.innerHeight,tall=W<H;
   var ah=tall?Math.min(H*0.58,W*1.18):H;
