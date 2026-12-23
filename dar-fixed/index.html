@@ -166,7 +166,7 @@ body{overflow-x:clip;background:var(--butter)}
 .band--dark .band__title,.band--dark .step__time,.band--dark .band__kicker{color:var(--butter)}
 @media(min-width:860px){.band--dark .wrap{display:grid;grid-template-columns:5fr 7fr;gap:60px}.band--dark .band__head{position:sticky;top:90px;align-self:start}}
 .steps{grid-template-columns:1fr!important;gap:0}
-.step{grid-template-columns:clamp(90px,14vw,180px) 1fr;padding:30px 0;border-top:2px solid #f9e3b466;border-bottom:0}
+.step{grid-template-columns:max-content 1fr;padding:30px 0;border-top:2px solid #f9e3b466;border-bottom:0}.step>div{min-width:0}.step__time{direction:rtl;unicode-bidi:isolate;white-space:nowrap}
 
 :root{--brick:#922a28;--butter:#f7e4c7}
 
